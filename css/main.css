@@ -3351,4 +3351,225 @@ html[data-useragent*='rv:11.0'] .ss-go-top::after {
   display: none;
 }
 
+/* ===================================================================
+ * Custom Enhancements & 50 LPA Developer Additions
+ * =================================================================== */
+
+/* --- Skill Tags --- */
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1.4rem;
+}
+
+.skill-tags span {
+  display: inline-block;
+  font-family: "Roboto", sans-serif;
+  font-size: 1.2rem;
+  font-weight: 500;
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  background: rgba(207, 23, 103, 0.12);
+  color: #ff4081;
+  border: 1px solid rgba(207, 23, 103, 0.3);
+  transition: all 0.3s ease;
+}
+
+.skill-tags span:hover {
+  background: rgba(207, 23, 103, 0.25);
+  color: #ffffff;
+  border-color: #cf1767;
+  transform: translateY(-2px);
+}
+
+/* --- Hero Buttons --- */
+.intro-buttons {
+  margin-top: 3.2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.6rem;
+  align-items: center;
+}
+
+.intro-buttons .btn {
+  font-size: 1.3rem;
+  letter-spacing: 0.2rem;
+  height: 5.4rem;
+  line-height: 5rem;
+  padding: 0 3rem;
+  margin-bottom: 0;
+  border-radius: 4px;
+}
+
+.intro-buttons .btn--primary {
+  background-color: #cf1767;
+  border-color: #cf1767;
+  color: #ffffff;
+  box-shadow: 0 4px 20px rgba(207, 23, 103, 0.4);
+}
+
+.intro-buttons .btn--primary:hover,
+.intro-buttons .btn--primary:focus {
+  background-color: #e01e74;
+  border-color: #e01e74;
+  box-shadow: 0 6px 25px rgba(207, 23, 103, 0.6);
+  transform: translateY(-2px);
+}
+
+.intro-buttons .btn--stroke {
+  background-color: transparent;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  color: #ffffff;
+}
+
+.intro-buttons .btn--stroke:hover,
+.intro-buttons .btn--stroke:focus {
+  border-color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* --- Featured Project Highlight (MY OWN REDIS SERVER) --- */
+.masonry__brick--featured {
+  width: 100% !important;
+  margin-bottom: 70px;
+}
+
+.item-folio--featured {
+  background: #0f172a !important;
+  border: 2px solid #ff3b30 !important;
+  box-shadow: 0 12px 35px rgba(255, 59, 48, 0.22), 0 0 20px rgba(207, 23, 103, 0.25);
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  padding: 40px !important;
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.item-folio--featured:hover {
+  border-color: #ff5252 !important;
+  box-shadow: 0 18px 45px rgba(255, 59, 48, 0.35), 0 0 30px rgba(207, 23, 103, 0.4);
+  transform: translateY(-6px);
+}
+
+.item-folio--featured .item-folio__title {
+  color: #ffffff !important;
+  font-size: 2.4rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.05rem;
+  background: linear-gradient(135deg, #ffffff 0%, #ff8a80 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-top: 1rem;
+}
+
+.item-folio--featured .item-folio__cat {
+  color: #ff8a80 !important;
+  font-size: 1.5rem !important;
+  font-weight: 500 !important;
+}
+
+.item-folio--featured .item-folio__caption {
+  display: block !important;
+  margin-top: 1.6rem;
+}
+
+.item-folio--featured .item-folio__caption p {
+  color: #cbd5e1 !important;
+  font-size: 1.5rem;
+  line-height: 1.7;
+}
+
+.featured-ribbon {
+  background: linear-gradient(90deg, #dc2626 0%, #cf1767 100%);
+  color: #ffffff;
+  font-family: "Roboto", sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 0.18rem;
+  text-transform: uppercase;
+  padding: 1rem 1.6rem;
+  margin: -40px -40px 24px -40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  box-shadow: 0 4px 15px rgba(220, 38, 38, 0.4);
+}
+
+.item-folio__tech-stack {
+  margin-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  justify-content: center;
+}
+
+.tech-tag {
+  display: inline-block;
+  font-family: "Roboto", sans-serif;
+  font-size: 1.2rem;
+  font-weight: 500;
+  padding: 0.4rem 1.2rem;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #e2e8f0;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.tech-tag--highlight {
+  background: rgba(255, 59, 48, 0.18);
+  color: #ff8a80;
+  border: 1px solid rgba(255, 59, 48, 0.45);
+}
+
+/* --- Project Card Descriptions --- */
+.item-folio__caption-preview {
+  margin-top: 1.2rem;
+  font-size: 1.4rem;
+  line-height: 1.6;
+  color: #64748b;
+}
+
+/* --- Contact Enhancements --- */
+.contact-email-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  background: linear-gradient(135deg, #cf1767 0%, #e01e74 100%);
+  color: #ffffff !important;
+  font-size: 1.6rem;
+  font-weight: 500;
+  padding: 1.6rem 3.2rem;
+  border-radius: 50px;
+  box-shadow: 0 8px 25px rgba(207, 23, 103, 0.4);
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.contact-email-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 35px rgba(207, 23, 103, 0.6);
+  color: #ffffff !important;
+}
+
+@media screen and (max-width: 800px) {
+  .masonry__brick--featured {
+    width: 100% !important;
+  }
+
+  .item-folio--featured {
+    padding: 24px !important;
+  }
+
+  .featured-ribbon {
+    margin: -24px -24px 20px -24px;
+    font-size: 1rem;
+    padding: 0.8rem 1rem;
+  }
+}
+
+
 
